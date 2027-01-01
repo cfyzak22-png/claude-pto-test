@@ -1,0 +1,1201 @@
+{
+ "subjects": [
+  {
+   "key": "декларация_песок",
+   "kind": "документ"
+  },
+  {
+   "key": "сертификат_лента",
+   "kind": "документ"
+  },
+  {
+   "key": "лента_сигнальная",
+   "kind": "материал"
+  },
+  {
+   "key": "гофротруба_110",
+   "kind": "материал"
+  },
+  {
+   "key": "кабель_КЛ1",
+   "kind": "материал"
+  },
+  {
+   "key": "труба_ССД_160",
+   "kind": "материал"
+  },
+  {
+   "key": "лоток_фасад",
+   "kind": "изделие"
+  }
+ ],
+ "vocab": [
+  {
+   "attribute": "материал",
+   "canonical": "ПЭ",
+   "variants": [
+    "ПНД",
+    "полиэтилен",
+    "ПЭ",
+    "полиэтилен низкого давления"
+   ],
+   "approved_by": "синтетический эталон P0.1",
+   "approved_date": "28.10.2026"
+  },
+  {
+   "attribute": "материал",
+   "canonical": "ПВХ",
+   "variants": [
+    "ПВХ",
+    "поливинилхлорид"
+   ],
+   "approved_by": "синтетический эталон P0.1",
+   "approved_date": "28.10.2026"
+  }
+ ],
+ "documents": [
+  {
+   "lineage_key": "РД-ЛИСТ7",
+   "doc_type": "лист РД",
+   "layer": "РД",
+   "number_raw": "РД-ЛИСТ7",
+   "versions": [
+    {
+     "file": "01_РД/ЭОМ_синт.pdf",
+     "page_from": 1,
+     "page_to": 1,
+     "content_fp": "fp:РД-ЛИСТ7:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "РД-СПЕЦ",
+   "doc_type": "спецификация",
+   "layer": "РД",
+   "number_raw": "РД-СПЕЦ",
+   "versions": [
+    {
+     "file": "01_РД/ЭОМ_синт.pdf",
+     "page_from": 2,
+     "page_to": 3,
+     "content_fp": "fp:РД-СПЕЦ:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "СМЕТА",
+   "doc_type": "смета",
+   "layer": "смета",
+   "number_raw": "СМЕТА",
+   "versions": [
+    {
+     "file": "02_Смета/Смета_синт.xlsx",
+     "page_from": null,
+     "page_to": null,
+     "content_fp": "fp:СМЕТА:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "АОСР-1",
+   "doc_type": "АОСР",
+   "layer": "ИД",
+   "number_raw": "АОСР-1",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 1,
+     "page_to": 2,
+     "content_fp": "fp:АОСР-1:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "АОСР-2",
+   "doc_type": "АОСР",
+   "layer": "ИД",
+   "number_raw": "АОСР-2",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 3,
+     "page_to": 4,
+     "content_fp": "fp:АОСР-2:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "АОСР-3",
+   "doc_type": "АОСР",
+   "layer": "ИД",
+   "number_raw": "АОСР-3",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 5,
+     "page_to": 6,
+     "content_fp": "fp:АОСР-3:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "ДЕКЛ-ПЕСОК",
+   "doc_type": "декларация",
+   "layer": "документ_качества",
+   "number_raw": "ДЕКЛ-ПЕСОК",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 7,
+     "page_to": 7,
+     "content_fp": "fp:ДЕКЛ-ПЕСОК:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "АОСР-4",
+   "doc_type": "АОСР",
+   "layer": "ИД",
+   "number_raw": "АОСР-4",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 8,
+     "page_to": 9,
+     "content_fp": "fp:АОСР-4:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "СЕРТ-ЛЕНТА",
+   "doc_type": "сертификат",
+   "layer": "документ_качества",
+   "number_raw": "СЕРТ-ЛЕНТА",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 10,
+     "page_to": 10,
+     "content_fp": "fp:СЕРТ-ЛЕНТА:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "АОСР-5",
+   "doc_type": "АОСР",
+   "layer": "ИД",
+   "number_raw": "АОСР-5",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 11,
+     "page_to": 12,
+     "content_fp": "fp:АОСР-5:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "СЕРТ-ГОФРА",
+   "doc_type": "сертификат",
+   "layer": "документ_качества",
+   "number_raw": "СЕРТ-ГОФРА",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 13,
+     "page_to": 13,
+     "content_fp": "fp:СЕРТ-ГОФРА:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "АОСР-6",
+   "doc_type": "АОСР",
+   "layer": "ИД",
+   "number_raw": "АОСР-6",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 14,
+     "page_to": 15,
+     "content_fp": "fp:АОСР-6:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "СЕРТ-КАБЕЛЬ",
+   "doc_type": "сертификат",
+   "layer": "документ_качества",
+   "number_raw": "СЕРТ-КАБЕЛЬ",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 16,
+     "page_to": 16,
+     "content_fp": "fp:СЕРТ-КАБЕЛЬ:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "ИС-1",
+   "doc_type": "исполнительная схема",
+   "layer": "ИД",
+   "number_raw": "ИС-1",
+   "versions": [
+    {
+     "file": "03_ИД/Комплект_синт.pdf",
+     "page_from": 17,
+     "page_to": 17,
+     "content_fp": "fp:ИС-1:v1"
+    }
+   ]
+  },
+  {
+   "lineage_key": "ПИСЬМО-6212",
+   "doc_type": "письмо",
+   "layer": "согласование",
+   "number_raw": "ПИСЬМО-6212",
+   "versions": [
+    {
+     "file": "04_Согласования/Письмо_6212_синт.pdf",
+     "page_from": 1,
+     "page_to": 2,
+     "content_fp": "fp:ПИСЬМО-6212:v1"
+    }
+   ]
+  }
+ ],
+ "text_blocks": [
+  {
+   "key": "tb-a3-decl",
+   "doc": "АОСР-3",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3",
+   "text_raw": "п3.документ: ЕАЭС N RU Д-RU.РА01.В.45689/25",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a4-cert",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3",
+   "text_raw": "п3.документ: РОСС RU.З2001.04ИБФ1.ОСП28.56845",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-rd-lse",
+   "doc": "РД-ЛИСТ7",
+   "page": 1,
+   "zone": "разрез",
+   "field_path": "разрез",
+   "text_raw": "разрез А-А: ЛСЭ-400",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-is-lse",
+   "doc": "ИС-1",
+   "page": 1,
+   "zone": "обозначения",
+   "field_path": "обозначения",
+   "text_raw": "условные обозначения: ЛСЭ-400",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a4-lse",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3",
+   "text_raw": "п3.материал: ЛСЭ300",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-est-lse",
+   "doc": "СМЕТА",
+   "page": 1,
+   "zone": "поз103",
+   "field_path": "поз103",
+   "text_raw": "поз. 103: ЛСЭ-300",
+   "method": "xlsx_родной",
+   "flags": []
+  },
+  {
+   "key": "tb-a4-mat",
+   "doc": "АОСР-4",
+   "page": 2,
+   "zone": "п7",
+   "field_path": "п7",
+   "text_raw": "п7: ПВХ",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a5-mat1",
+   "doc": "АОСР-5",
+   "page": 1,
+   "zone": "п1",
+   "field_path": "п1",
+   "text_raw": "п1: ПВХ",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a5-mat3",
+   "doc": "АОСР-5",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3",
+   "text_raw": "п3: ПНД",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a6-mat",
+   "doc": "АОСР-6",
+   "page": 1,
+   "zone": "п1",
+   "field_path": "п1",
+   "text_raw": "п1: ПВХ",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-rd-ssd-q",
+   "doc": "РД-СПЕЦ",
+   "page": 1,
+   "zone": "таблица",
+   "field_path": "таблица",
+   "text_raw": "поз. труба ССД: 43 шт",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-est-ssd-q",
+   "doc": "СМЕТА",
+   "page": 1,
+   "zone": "поз88",
+   "field_path": "поз88",
+   "text_raw": "поз. 88: 160 м",
+   "method": "xlsx_родной",
+   "flags": []
+  },
+  {
+   "key": "tb-is-ssd-q",
+   "doc": "ИС-1",
+   "page": 1,
+   "zone": "экспликация",
+   "field_path": "экспликация",
+   "text_raw": "экспликация: 160 м",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a4-ssd-q",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п1",
+   "field_path": "п1",
+   "text_raw": "п1: 60 м",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-rd-ssd-d",
+   "doc": "РД-СПЕЦ",
+   "page": 1,
+   "zone": "таблица",
+   "field_path": "таблица",
+   "text_raw": "наименование: 160 мм",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a4-ssd-d",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3",
+   "text_raw": "п3: 160 мм",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a1-p7",
+   "doc": "АОСР-1",
+   "page": 2,
+   "zone": "п7",
+   "field_path": "п7",
+   "text_raw": "п7: Монтаж лотка металлического вдоль фасада здания",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a6-nd",
+   "doc": "АОСР-6",
+   "page": 1,
+   "zone": "п6",
+   "field_path": "п6",
+   "text_raw": "п6: ГОСТ 31995-2013",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-rd-tray",
+   "doc": "РД-ЛИСТ7",
+   "page": 1,
+   "zone": "спецификация",
+   "field_path": "спецификация",
+   "text_raw": "спецификация: 35102",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a2-tray",
+   "doc": "АОСР-2",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3",
+   "text_raw": "п3.материал: 35103",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a4-p3",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "field_path": "п3.текст",
+   "text_raw": "Лента сигнальная ЛСЭ300 – сертификат соответствия № РОСС RU.З2001.04ИБФ1.ОСП28.56845",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a6-p6",
+   "doc": "АОСР-6",
+   "page": 1,
+   "zone": "п6",
+   "field_path": "п6.текст",
+   "text_raw": "ГОСТ 31995-2013 «Кабели силовые с пластмассовой изоляцией на напряжение 0,66; 1 и 3кВ»",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a6-p1",
+   "doc": "АОСР-6",
+   "page": 1,
+   "zone": "п1",
+   "field_path": "п1.текст",
+   "text_raw": "Кабель ВБбШв 5х240 ООО «Компания «ИНТЕРЬЕР»» сертификат ЕАЭС RU C-RU.АГ67.В.00293/25 до 28.10.2030",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a5-p1",
+   "doc": "АОСР-5",
+   "page": 1,
+   "zone": "п1",
+   "field_path": "п1.текст",
+   "text_raw": "«Прокладка гофрированных ПВХ труб» » для прокладки кабеля",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-is-leg",
+   "doc": "ИС-1",
+   "page": 1,
+   "zone": "обозначения",
+   "field_path": "обозначения.текст",
+   "text_raw": "Проклака кабеля в трубе ССД Пайп Ø160мм",
+   "method": "текстовый_слой",
+   "flags": [
+    "ВИДИМОСТЬ_ПРОВЕРЕНА"
+   ]
+  },
+  {
+   "key": "tb-a3-ocr",
+   "doc": "АОСР-3",
+   "page": 2,
+   "zone": "подписи",
+   "field_path": "подписи.текст",
+   "text_raw": "Производитель работ: кабeль проложен",
+   "method": "ocr",
+   "flags": []
+  }
+ ],
+ "evidence": [
+  {
+   "key": "ev-a3-decl",
+   "doc": "АОСР-3",
+   "page": 1,
+   "zone": "п3",
+   "quote_raw": "ЕАЭС N RU Д-RU.РА01.В.45689/25",
+   "method": "текстовый_слой",
+   "text_block": "tb-a3-decl"
+  },
+  {
+   "key": "ev-decl-vis",
+   "doc": "ДЕКЛ-ПЕСОК",
+   "page": 1,
+   "zone": "номер",
+   "quote_raw": "ЕАЭС N RU Д-RU.РА02.В.45689/25",
+   "method": "текстовый_слой"
+  },
+  {
+   "key": "ev-a4-cert",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "quote_raw": "РОСС RU.З2001.04ИБФ1.ОСП28.56845",
+   "method": "текстовый_слой",
+   "text_block": "tb-a4-cert"
+  },
+  {
+   "key": "ev-cert-vis",
+   "doc": "СЕРТ-ЛЕНТА",
+   "page": 1,
+   "zone": "номер",
+   "quote_raw": "РОСС RU.32001.04ИБФ1.ОСП28.56845",
+   "method": "текстовый_слой"
+  },
+  {
+   "key": "ev-cert-ocr",
+   "doc": "СЕРТ-ЛЕНТА",
+   "page": 1,
+   "zone": "номер",
+   "quote_raw": "РОСС RU.32001.04ИБФ1.ОСП28.56845",
+   "method": "ocr"
+  },
+  {
+   "key": "ev-rd-lse",
+   "doc": "РД-ЛИСТ7",
+   "page": 1,
+   "zone": "разрез",
+   "quote_raw": "ЛСЭ-400",
+   "method": "текстовый_слой",
+   "text_block": "tb-rd-lse"
+  },
+  {
+   "key": "ev-is-lse",
+   "doc": "ИС-1",
+   "page": 1,
+   "zone": "обозначения",
+   "quote_raw": "ЛСЭ-400",
+   "method": "текстовый_слой",
+   "text_block": "tb-is-lse"
+  },
+  {
+   "key": "ev-a4-lse",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "quote_raw": "ЛСЭ300",
+   "method": "текстовый_слой",
+   "text_block": "tb-a4-lse"
+  },
+  {
+   "key": "ev-est-lse",
+   "doc": "СМЕТА",
+   "page": 1,
+   "zone": "поз103",
+   "quote_raw": "ЛСЭ-300",
+   "method": "xlsx_родной",
+   "text_block": "tb-est-lse"
+  },
+  {
+   "key": "ev-a4-mat",
+   "doc": "АОСР-4",
+   "page": 2,
+   "zone": "п7",
+   "quote_raw": "ПВХ",
+   "method": "текстовый_слой",
+   "text_block": "tb-a4-mat"
+  },
+  {
+   "key": "ev-a5-mat1",
+   "doc": "АОСР-5",
+   "page": 1,
+   "zone": "п1",
+   "quote_raw": "ПВХ",
+   "method": "текстовый_слой",
+   "text_block": "tb-a5-mat1"
+  },
+  {
+   "key": "ev-a5-mat3",
+   "doc": "АОСР-5",
+   "page": 1,
+   "zone": "п3",
+   "quote_raw": "ПНД",
+   "method": "текстовый_слой",
+   "text_block": "tb-a5-mat3"
+  },
+  {
+   "key": "ev-a6-mat",
+   "doc": "АОСР-6",
+   "page": 1,
+   "zone": "п1",
+   "quote_raw": "ПВХ",
+   "method": "текстовый_слой",
+   "text_block": "tb-a6-mat"
+  },
+  {
+   "key": "ev-gofra-vis",
+   "doc": "СЕРТ-ГОФРА",
+   "page": 1,
+   "zone": "продукция",
+   "quote_raw": "полиэтилен",
+   "method": "текстовый_слой"
+  },
+  {
+   "key": "ev-gofra-ocr",
+   "doc": "СЕРТ-ГОФРА",
+   "page": 1,
+   "zone": "продукция",
+   "quote_raw": "полиэтилен",
+   "method": "ocr"
+  },
+  {
+   "key": "ev-rd-ssd-q",
+   "doc": "РД-СПЕЦ",
+   "page": 1,
+   "zone": "таблица",
+   "quote_raw": "43",
+   "method": "текстовый_слой",
+   "text_block": "tb-rd-ssd-q"
+  },
+  {
+   "key": "ev-est-ssd-q",
+   "doc": "СМЕТА",
+   "page": 1,
+   "zone": "поз88",
+   "quote_raw": "160",
+   "method": "xlsx_родной",
+   "text_block": "tb-est-ssd-q"
+  },
+  {
+   "key": "ev-is-ssd-q",
+   "doc": "ИС-1",
+   "page": 1,
+   "zone": "экспликация",
+   "quote_raw": "160",
+   "method": "текстовый_слой",
+   "text_block": "tb-is-ssd-q"
+  },
+  {
+   "key": "ev-a4-ssd-q",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п1",
+   "quote_raw": "60",
+   "method": "текстовый_слой",
+   "text_block": "tb-a4-ssd-q"
+  },
+  {
+   "key": "ev-rd-ssd-d",
+   "doc": "РД-СПЕЦ",
+   "page": 1,
+   "zone": "таблица",
+   "quote_raw": "160",
+   "method": "текстовый_слой",
+   "text_block": "tb-rd-ssd-d"
+  },
+  {
+   "key": "ev-a4-ssd-d",
+   "doc": "АОСР-4",
+   "page": 1,
+   "zone": "п3",
+   "quote_raw": "160",
+   "method": "текстовый_слой",
+   "text_block": "tb-a4-ssd-d"
+  },
+  {
+   "key": "ev-a1-p7",
+   "doc": "АОСР-1",
+   "page": 2,
+   "zone": "п7",
+   "quote_raw": "Монтаж лотка металлического вдоль фасада здания",
+   "method": "текстовый_слой",
+   "text_block": "tb-a1-p7"
+  },
+  {
+   "key": "ev-a6-nd",
+   "doc": "АОСР-6",
+   "page": 1,
+   "zone": "п6",
+   "quote_raw": "ГОСТ 31995-2013",
+   "method": "текстовый_слой",
+   "text_block": "tb-a6-nd"
+  },
+  {
+   "key": "ev-cab-vis",
+   "doc": "СЕРТ-КАБЕЛЬ",
+   "page": 1,
+   "zone": "нд",
+   "quote_raw": "ГОСТ 31996-2012",
+   "method": "текстовый_слой"
+  },
+  {
+   "key": "ev-cab-ocr",
+   "doc": "СЕРТ-КАБЕЛЬ",
+   "page": 1,
+   "zone": "нд",
+   "quote_raw": "ГОСТ 31996-2012",
+   "method": "ocr"
+  },
+  {
+   "key": "ev-rd-tray",
+   "doc": "РД-ЛИСТ7",
+   "page": 1,
+   "zone": "спецификация",
+   "quote_raw": "35102",
+   "method": "текстовый_слой",
+   "text_block": "tb-rd-tray"
+  },
+  {
+   "key": "ev-a2-tray",
+   "doc": "АОСР-2",
+   "page": 1,
+   "zone": "п3",
+   "quote_raw": "35103",
+   "method": "текстовый_слой",
+   "text_block": "tb-a2-tray"
+  }
+ ],
+ "basis": [
+  {
+   "key": "ГОСТ-31996",
+   "kind": "норматив",
+   "ref": "ГОСТ 31996-2012",
+   "B": 1,
+   "title": "синтетическое основание: реквизит без текста"
+  }
+ ],
+ "facts": [
+  {
+   "key": "a3-decl",
+   "doc": "АОСР-3",
+   "subject": "декларация_песок",
+   "attribute": "номер_документа",
+   "value_raw": "ЕАЭС N RU Д-RU.РА01.В.45689/25",
+   "evidence": [
+    "ev-a3-decl"
+   ],
+   "field_path": "п3.документ",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "decl-no",
+   "doc": "ДЕКЛ-ПЕСОК",
+   "subject": "декларация_песок",
+   "attribute": "номер_документа",
+   "value_raw": "ЕАЭС N RU Д-RU.РА02.В.45689/25",
+   "evidence": [
+    "ev-decl-vis"
+   ],
+   "field_path": "номер",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a4-cert",
+   "doc": "АОСР-4",
+   "subject": "сертификат_лента",
+   "attribute": "номер_документа",
+   "value_raw": "РОСС RU.З2001.04ИБФ1.ОСП28.56845",
+   "evidence": [
+    "ev-a4-cert"
+   ],
+   "field_path": "п3.документ",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "cert-no",
+   "doc": "СЕРТ-ЛЕНТА",
+   "subject": "сертификат_лента",
+   "attribute": "номер_документа",
+   "value_raw": "РОСС RU.32001.04ИБФ1.ОСП28.56845",
+   "evidence": [
+    "ev-cert-vis",
+    "ev-cert-ocr"
+   ],
+   "field_path": "номер",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "rd-lse",
+   "doc": "РД-ЛИСТ7",
+   "subject": "лента_сигнальная",
+   "attribute": "марка",
+   "value_raw": "ЛСЭ-400",
+   "evidence": [
+    "ev-rd-lse"
+   ],
+   "field_path": "разрез А-А",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "is-lse",
+   "doc": "ИС-1",
+   "subject": "лента_сигнальная",
+   "attribute": "марка",
+   "value_raw": "ЛСЭ-400",
+   "evidence": [
+    "ev-is-lse"
+   ],
+   "field_path": "условные обозначения",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a4-lse",
+   "doc": "АОСР-4",
+   "subject": "лента_сигнальная",
+   "attribute": "марка",
+   "value_raw": "ЛСЭ300",
+   "evidence": [
+    "ev-a4-lse"
+   ],
+   "field_path": "п3.материал",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "est-lse",
+   "doc": "СМЕТА",
+   "subject": "лента_сигнальная",
+   "attribute": "марка",
+   "value_raw": "ЛСЭ-300",
+   "evidence": [
+    "ev-est-lse"
+   ],
+   "field_path": "поз. 103",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a4-mat",
+   "doc": "АОСР-4",
+   "subject": "гофротруба_110",
+   "attribute": "материал",
+   "value_raw": "ПВХ",
+   "evidence": [
+    "ev-a4-mat"
+   ],
+   "field_path": "п7",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a5-mat1",
+   "doc": "АОСР-5",
+   "subject": "гофротруба_110",
+   "attribute": "материал",
+   "value_raw": "ПВХ",
+   "evidence": [
+    "ev-a5-mat1"
+   ],
+   "field_path": "п1",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a5-mat3",
+   "doc": "АОСР-5",
+   "subject": "гофротруба_110",
+   "attribute": "материал",
+   "value_raw": "ПНД",
+   "evidence": [
+    "ev-a5-mat3"
+   ],
+   "field_path": "п3",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a6-mat",
+   "doc": "АОСР-6",
+   "subject": "гофротруба_110",
+   "attribute": "материал",
+   "value_raw": "ПВХ",
+   "evidence": [
+    "ev-a6-mat"
+   ],
+   "field_path": "п1",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "gofra-mat",
+   "doc": "СЕРТ-ГОФРА",
+   "subject": "гофротруба_110",
+   "attribute": "материал",
+   "value_raw": "полиэтилен",
+   "evidence": [
+    "ev-gofra-vis",
+    "ev-gofra-ocr"
+   ],
+   "field_path": "продукция",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "rd-ssd-q",
+   "doc": "РД-СПЕЦ",
+   "subject": "труба_ССД_160",
+   "attribute": "количество",
+   "value_raw": "43",
+   "evidence": [
+    "ev-rd-ssd-q"
+   ],
+   "field_path": "поз. труба ССД",
+   "link_level": 2,
+   "link_basis": "позиция",
+   "unit_raw": "шт",
+   "work_type": "прокладка",
+   "scope": "весь_объект"
+  },
+  {
+   "key": "est-ssd-q",
+   "doc": "СМЕТА",
+   "subject": "труба_ССД_160",
+   "attribute": "количество",
+   "value_raw": "160",
+   "evidence": [
+    "ev-est-ssd-q"
+   ],
+   "field_path": "поз. 88",
+   "link_level": 2,
+   "link_basis": "позиция",
+   "unit_raw": "м",
+   "work_type": "прокладка",
+   "scope": "весь_объект"
+  },
+  {
+   "key": "is-ssd-q",
+   "doc": "ИС-1",
+   "subject": "труба_ССД_160",
+   "attribute": "количество",
+   "value_raw": "160",
+   "evidence": [
+    "ev-is-ssd-q"
+   ],
+   "field_path": "экспликация",
+   "link_level": 2,
+   "link_basis": "позиция",
+   "unit_raw": "м",
+   "work_type": "прокладка",
+   "scope": "весь_объект"
+  },
+  {
+   "key": "a4-ssd-q",
+   "doc": "АОСР-4",
+   "subject": "труба_ССД_160",
+   "attribute": "количество",
+   "value_raw": "60",
+   "evidence": [
+    "ev-a4-ssd-q"
+   ],
+   "field_path": "п1",
+   "link_level": 2,
+   "link_basis": "позиция",
+   "unit_raw": "м",
+   "work_type": "прокладка",
+   "scope": "акт",
+   "period_from": "06.10.2026",
+   "period_to": "07.10.2026"
+  },
+  {
+   "key": "rd-ssd-d",
+   "doc": "РД-СПЕЦ",
+   "subject": "труба_ССД_160",
+   "attribute": "диаметр",
+   "value_raw": "160",
+   "evidence": [
+    "ev-rd-ssd-d"
+   ],
+   "field_path": "наименование",
+   "link_level": 2,
+   "link_basis": "позиция",
+   "unit_raw": "мм"
+  },
+  {
+   "key": "a4-ssd-d",
+   "doc": "АОСР-4",
+   "subject": "труба_ССД_160",
+   "attribute": "диаметр",
+   "value_raw": "160",
+   "evidence": [
+    "ev-a4-ssd-d"
+   ],
+   "field_path": "п3",
+   "link_level": 2,
+   "link_basis": "позиция",
+   "unit_raw": "мм"
+  },
+  {
+   "key": "a1-p7",
+   "doc": "АОСР-1",
+   "subject": "лоток_фасад",
+   "attribute": "наименование",
+   "value_raw": "Монтаж лотка металлического вдоль фасада здания",
+   "evidence": [
+    "ev-a1-p7"
+   ],
+   "field_path": "п7",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a6-nd",
+   "doc": "АОСР-6",
+   "subject": "кабель_КЛ1",
+   "attribute": "нд",
+   "value_raw": "ГОСТ 31995-2013",
+   "evidence": [
+    "ev-a6-nd"
+   ],
+   "field_path": "п6",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "cab-nd",
+   "doc": "СЕРТ-КАБЕЛЬ",
+   "subject": "кабель_КЛ1",
+   "attribute": "нд",
+   "value_raw": "ГОСТ 31996-2012",
+   "evidence": [
+    "ev-cab-vis",
+    "ev-cab-ocr"
+   ],
+   "field_path": "нд",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "rd-tray",
+   "doc": "РД-ЛИСТ7",
+   "subject": "лоток_фасад",
+   "attribute": "артикул",
+   "value_raw": "35102",
+   "evidence": [
+    "ev-rd-tray"
+   ],
+   "field_path": "спецификация",
+   "link_level": 2,
+   "link_basis": "позиция"
+  },
+  {
+   "key": "a2-tray",
+   "doc": "АОСР-2",
+   "subject": "лоток_фасад",
+   "attribute": "артикул",
+   "value_raw": "35103",
+   "evidence": [
+    "ev-a2-tray"
+   ],
+   "field_path": "п3.материал",
+   "link_level": 2,
+   "link_basis": "позиция"
+  }
+ ],
+ "attach": [],
+ "approvals": [
+  {
+   "key": "6212",
+   "doc": "ПИСЬМО-6212",
+   "number_raw": "01.19/6212",
+   "date": "23.09.2026",
+   "items": [
+    {
+     "item_no": "1.2",
+     "subject": "лоток_фасад",
+     "attribute": "артикул",
+     "decision": "согласовано_с_условием",
+     "value_raw": "35103",
+     "condition_text": "неперфорированный 200×100 или эквивалент",
+     "in_rd": "неизвестно"
+    }
+   ]
+  }
+ ],
+ "approval_scope": [
+  {
+   "subject": "лоток_фасад",
+   "complete": true
+  }
+ ],
+ "zones": [
+  {
+   "doc": "АОСР-5",
+   "page": 2,
+   "zone": "п_доп",
+   "status": "F1",
+   "method": "текстовый_слой",
+   "note": "строка находится в другом месте текстового слоя"
+  }
+ ],
+ "fields": [
+  {
+   "doc": "АОСР-5",
+   "field": "доп_сведения",
+   "page": 2,
+   "zone": "п_доп",
+   "status": "НЕ_УСТАНОВЛЕНО"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "evidence": [
+  {
+   "key": "ev-decl-ocr",
+   "doc": "ДЕКЛ-ПЕСОК",
+   "page": 1,
+   "zone": "номер",
+   "quote_raw": "ЕАЭС N RU Д-RU.РА02.В.45689/25",
+   "method": "ocr"
+  }
+ ],
+ "attach": [
+  {
+   "fact": "decl-no",
+   "evidence": [
+    "ev-decl-ocr"
+   ]
+  }
+ ]
+}

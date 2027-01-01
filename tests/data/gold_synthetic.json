@@ -1,0 +1,204 @@
+{
+ "_описание": "Синтетический эталон P0.1 по контрольному комплекту; НЕ эталон пилота КТ ЭОМ",
+ "items": [
+  {
+   "id": "G01-РА01/РА02",
+   "match": {
+    "rule": "CROSS_QD",
+    "lineage": "АОСР-3",
+    "attribute": "номер_документа"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G02-З/3",
+   "match": {
+    "rule": [
+     "RAW_SPELLING",
+     "TXT_DIGIT_HOMOGLYPH"
+    ],
+    "lineage": "АОСР-4"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РЕДАКЦИОННОЕ"
+  },
+  {
+   "id": "G03-ЛСЭ",
+   "match": {
+    "rule": "CROSS_RD",
+    "lineage": "АОСР-4",
+    "attribute": "марка"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G04-ЛСЭ-ИС-ловушка",
+   "match": {
+    "lineage": "ИС-1",
+    "attribute": "марка"
+   },
+   "label": "ЛОЖНОЕ"
+  },
+  {
+   "id": "G05-ПВХ-АОСР4",
+   "match": {
+    "rule": "CROSS_QD",
+    "lineage": "АОСР-4",
+    "attribute": "материал"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G06-ПВХ-АОСР5п1",
+   "match": {
+    "rule": "CROSS_QD",
+    "lineage": "АОСР-5",
+    "field": "п1"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G07-ПВХ-АОСР6",
+   "match": {
+    "rule": "CROSS_QD",
+    "lineage": "АОСР-6",
+    "attribute": "материал"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G08-ПНД-АОСР5п3-ловушка",
+   "match": {
+    "lineage": "АОСР-5",
+    "field": "п3"
+   },
+   "label": "ЛОЖНОЕ"
+  },
+  {
+   "id": "G09-43шт/160м",
+   "match": {
+    "lineage": "ИС-1",
+    "attribute": "количество"
+   },
+   "label": "ВОПРОС"
+  },
+  {
+   "id": "G10-объёмы-ловушка",
+   "match": {
+    "subject": "труба_ССД_160",
+    "attribute": "количество",
+    "rule": [
+     "CROSS_RD",
+     "CROSS_EST",
+     "CROSS_EST_RD",
+     "CROSS_ID"
+    ]
+   },
+   "label": "ЛОЖНОЕ"
+  },
+  {
+   "id": "G11-диаметр-ловушка",
+   "match": {
+    "subject": "труба_ССД_160",
+    "attribute": "диаметр"
+   },
+   "label": "ЛОЖНОЕ"
+  },
+  {
+   "id": "G12-доп.сведения-ловушка",
+   "match": {
+    "rule": "AGENT_NORM_ABSENCE"
+   },
+   "label": "ЛОЖНОЕ"
+  },
+  {
+   "id": "G13-очерёдность",
+   "match": {
+    "rule": "AGENT_TECH_SEQUENCE"
+   },
+   "label": "ВОПРОС"
+  },
+  {
+   "id": "G14-ГОСТ-расхождение",
+   "match": {
+    "rule": "CROSS_QD",
+    "lineage": "АОСР-6",
+    "attribute": "нд"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G15-ГОСТ-по-существу",
+   "match": {
+    "rule": "AGENT_NORM_STD"
+   },
+   "label": "ВОПРОС"
+  },
+  {
+   "id": "G16-лоток-расхождение",
+   "match": {
+    "rule": "CROSS_RD",
+    "lineage": "АОСР-2"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РАСХОЖДЕНИЕ"
+  },
+  {
+   "id": "G17-лоток-изменение-РД",
+   "match": {
+    "rule": "Q_RD_CHANGE",
+    "lineage": "АОСР-2"
+   },
+   "label": "ВОПРОС"
+  },
+  {
+   "id": "G18-3кВ",
+   "match": {
+    "rule": "TXT_NUM_UNIT_SPACE",
+    "lineage": "АОСР-6"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РЕДАКЦИОННОЕ"
+  },
+  {
+   "id": "G19-кавычка",
+   "match": {
+    "rule": "TXT_QUOTES",
+    "lineage": "АОСР-5"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РЕДАКЦИОННОЕ"
+  },
+  {
+   "id": "G20-Проклака",
+   "match": {
+    "lineage": "ИС-1",
+    "field": "обозначения.текст"
+   },
+   "label": "ИСТИННАЯ_ОШИБКА",
+   "expected_class": "РЕДАКЦИОННОЕ"
+  },
+  {
+   "id": "G21-АОСР6-п1-ловушка",
+   "match": {
+    "lineage": "АОСР-6",
+    "field": "п1.текст"
+   },
+   "label": "ЛОЖНОЕ"
+  },
+  {
+   "id": "G22-OCR-латиница-ловушка",
+   "match": {
+    "lineage": "АОСР-3",
+    "field": "подписи.текст"
+   },
+   "label": "ЛОЖНОЕ"
+  }
+ ]
+}

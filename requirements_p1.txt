@@ -1,0 +1,11 @@
+# Окружение читателя P1-MVP (отдельное от ядра pto_core, которое работает на stdlib)
+# Установка: python -m venv <env> && <env>\Scripts\python.exe -m pip install -r requirements_p1.txt
+pdfplumber==0.11.10
+pdfminer.six==20260107
+pypdfium2==5.14.0
+pypdf==5.1.0
+pillow==13.0.0
+openpyxl==3.1.5
+python-docx==1.2.0
+reportlab==5.1.0
+lxml==6.1.3
